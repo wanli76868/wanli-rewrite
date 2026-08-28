@@ -1,0 +1,3 @@
+display_name: "万里改写skill"
+short_description: "把口述碎片灵感加工成可直接开拍口播的 don 风格视频逐字稿与全套元数据（飞书表流水线）。"
+default_prompt: "用 $wanli-rewrite 处理一条碎片灵感：按流水线完成清洗、分类、相关性判定与 don 风格出稿。"
